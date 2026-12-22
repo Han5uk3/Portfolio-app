@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="ic_launcher_background">#08090B</color>
+    <!-- Tint of the notification icon (same sky blue as the website). -->
+    <color name="notification_accent">#6CC9FF</color>
+</resources>

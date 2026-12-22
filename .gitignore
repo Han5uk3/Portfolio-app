@@ -1,0 +1,23 @@
+.dart_tool/
+.packages
+build/
+.flutter-plugins
+.flutter-plugins-dependencies
+*.iml
+.idea/
+
+# Private settings: never commit (see .env.example)
+.env
+.env.*
+!.env.example
+
+# Firebase config with project keys (regenerate with `flutterfire configure`;
+# see android/app/google-services.json.example)
+android/app/google-services.json
+firebase.json
+
+# Editor and OS clutter
+.vscode/*
+!.vscode/launch.json
+.DS_Store
+Thumbs.db
